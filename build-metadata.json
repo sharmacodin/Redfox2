@@ -1,0 +1,62 @@
+{
+  "pipelineVersion": "2.5.0",
+  "target": "android-apk-release",
+  "app": {
+    "name": "Red fox",
+    "packageId": "com.mobile.studio.redfox",
+    "versionName": "1.0.2",
+    "versionCode": 1,
+    "orientation": "portrait"
+  },
+  "splash": {
+    "backgroundColor": "#09090b",
+    "showIcon": true,
+    "showSpinner": true,
+    "spinnerColor": "#f97316",
+    "durationMs": 2200,
+    "titleText": "Red fox",
+    "showTitle": true,
+    "themeStyle": "dark"
+  },
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.MODIFY_AUDIO_SETTINGS",
+    "android.permission.WAKE_LOCK",
+    "android.permission.FOREGROUND_SERVICE",
+    "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+    "android.permission.CAMERA",
+    "android.permission.VIBRATE",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_MEDIA_IMAGES",
+    "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.RECEIVE_SMS",
+    "android.permission.READ_SMS"
+  ],
+  "nativeBridges": {
+    "fileAndImageUpload": true,
+    "cameraChooserWithFileProvider": true,
+    "loudspeakerTtsBridge": true,
+    "webRtcAudioAndVideo": true,
+    "gboardClipboardPaste": true
+  },
+  "buildEnvironment": {
+    "minSdk": 24,
+    "targetSdk": 34,
+    "compileSdk": 34,
+    "gradlePlugin": "8.2.1",
+    "capacitor": "^6.0.0"
+  },
+  "signing": {
+    "alias": "release-key",
+    "algorithm": "RSA-2048",
+    "mode": "unaligned-unsigned-for-dev"
+  },
+  "source": {
+    "fileName": "RED_FOX_AI (51) (5).html",
+    "fileSizeBytes": 836471,
+    "hasCustomLogo": true
+  }
+}
